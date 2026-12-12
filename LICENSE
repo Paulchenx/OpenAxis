@@ -1,21 +1,41 @@
-MIT License
+OpenAxis | Licence scope
+Copyright (c) 2026 Paulchenx and respective contributors
 
-Copyright (c) 2026 Paulchenx
+This repository combines open software and a publicly viewable design.
+There is no single licence for every file. Paths are relative to the root.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+1. MIT (see LICENSES/MIT.txt)
+   - All Python scripts and tests in this revision, including cad/concept.py
+     and cad/preview.py, and the accompanying software documentation.
+   - LoadCases.csv, example_synthetic.csv, Feasibility.md, guide/*.md,
+     docs/app.js, docs/index.html, docs/style.css and .github/workflows/*.
+   - Examples of software use embedded in other files.
+   Commercial use and redistribution of MIT material remain permitted
+   under the MIT terms. Keep the required notices.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+2. OpenAxis personal use terms (see LICENSES/Personal-Use.md)
+   - cad/OpenAxis.FCStd, cad/OpenAxis.step and cad/concept.png.
+   - Design descriptions in cad/README.md and Architecture.md,
+     the design portions of README.md, README.de.md, ROADMAP.md and
+     CHANGELOG.md, assets/rotation.gif and docs/frames/*.webp.
+   Private non-commercial use and personal fabrication are permitted.
+   Public redistribution and commercial use require separate permission,
+   subject to the exceptions and limits in the full terms.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+3. Reserved project identity
+   - docs/logo.svg, assets/banner.png, docs/social.png and project branding.
+   No licence is granted to reuse these as branding or claim endorsement.
+   Accurate references to OpenAxis and links to the project are welcome.
+   Embedded assets keep their own terms regardless of the surrounding file.
+
+4. Other materials
+   Project policies and templates may be copied to participate in OpenAxis.
+   No additional permission is granted for unlisted material. Explicit
+   file-level notices and third-party rights must be respected.
+
+This notice does not revoke previous grants, limit rights under GitHub's
+terms or restrict uses allowed by law. Existing MIT rights remain in force.
+An output does not become restricted merely because an MIT tool produced
+it. This notice does not claim control over independent implementations.
+
+See CONTRIBUTING.md for contributions and LICENSES/DE.md for a German guide.

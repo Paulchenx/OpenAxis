@@ -41,4 +41,6 @@ Alle Zahlen sind Zielwerte. Die tatsächlichen Gesamtkosten, die nutzbare Reichw
 
 [Mitmachen](CONTRIBUTING.md) · [Umgang miteinander](CODE_OF_CONDUCT.md) · [Sicherheit](SECURITY.md)
 
-Für die Software und die zugehörige Softwaredokumentation gilt die [MIT-Lizenz](LICENSE). Die Lizenz für die Hardware ist noch offen.
+## Nutzungsrechte
+
+Die [Softwarewerkzeuge](LICENSES/MIT.txt) dürfen unter MIT auch kommerziell genutzt werden. Das Beispielmodell darfst du privat und nichtkommerziell untersuchen, verändern und für dich nachbauen. Für Weitergabe oder kommerzielle Nutzung der erfassten Entwürfe brauchst du grundsätzlich eine gesonderte Erlaubnis. Bestehende Rechte bleiben erhalten. Logo und Markenauftritt sind vorbehalten. [Details auf Deutsch](LICENSES/DE.md) · [Geltungsbereich](LICENSE)

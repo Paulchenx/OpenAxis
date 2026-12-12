@@ -84,4 +84,4 @@ Contributions are welcome. A useful next step is an independent gravity calculat
 
 ## License
 
-The software and accompanying software documentation use the [MIT License](../LICENSE). Hardware licensing remains undecided. The CAD files show a preliminary example design.
+The calculation tools use [MIT](../LICENSES/MIT.txt). The example geometry has [separate personal use terms](../LICENSES/Personal-Use.md). See the [licence map](../LICENSE).

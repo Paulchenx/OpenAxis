@@ -2,6 +2,10 @@
 
 Related issue and affected assumptions
 
+## Rights (choose one)
+- [ ] MIT software or data. I may submit these changes under MIT and have preserved required notices.
+- [ ] Personal-use design. I will provide the explicit statement in [the contribution agreement](https://github.com/Paulchenx/OpenAxis/blob/main/LICENSES/Contributions.md) with the final commit hash before merge.
+
 ## Evidence
 - [ ] Included a reproducible command or inspection procedure
 - [ ] Marked measured and synthetic data separately

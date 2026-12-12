@@ -1,5 +1,9 @@
 # Changes
 
+## Unreleased
+
+- Clarified MIT software, personal-use example designs, reserved branding and contribution terms. Prior grants and release archives are unchanged.
+
 ## v0.2.0-alpha.1 · First packaged preview
 
 - Six-axis example geometry in FreeCAD and STEP, with a rotating view.

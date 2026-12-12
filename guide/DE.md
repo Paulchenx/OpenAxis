@@ -25,3 +25,5 @@ Die [FreeCAD-Datei](../cad/OpenAxis.FCStd) zeigt 84 Einzelkörper. Die [STEP-Dat
 [Offene Aufgaben](https://github.com/Paulchenx/OpenAxis/issues) · [Diskussionen](https://github.com/Paulchenx/OpenAxis/discussions) · [Entwicklungsplan](../ROADMAP.md)
 
 Bitte gib bei eigenen Ergebnissen Einheiten, Quelle, Annahmen und eine reproduzierbare Befehlszeile an. Fragen und Beiträge sind auch auf Deutsch willkommen.
+
+[Software unter MIT und private Nutzung der Beispielmodelle](../LICENSES/DE.md)

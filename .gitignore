@@ -5,3 +5,12 @@ __pycache__/
 *.local
 .idea/
 .vscode/
+
+# Keep non-public engineering and credentials out of the public tree.
+/private/
+/OpenAxis-Privat/
+/production/
+*.key
+*.pem
+*.pfx
+.env.*

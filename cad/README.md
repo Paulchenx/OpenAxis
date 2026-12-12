@@ -17,6 +17,10 @@ The body uses cylindrical silver links, paired blue covers, graphite seals and a
 
 The pose uses **absolute** elevations 43°, 141° and 214° from +X towards +Z. This is a static visual envelope. The planar straight-line sum to the flange is 573 mm. The load model instead assumes a payload at 600 mm. A further 27 mm along the straight axis would align the projected distance only. Tool geometry, offsets and mass properties remain unresolved.
 
+## Design permissions
+
+The example FCStd, STEP and concept image are covered by the [personal use terms](../LICENSES/Personal-Use.md), subject to earlier rights. The Python scripts remain [MIT-licensed](../LICENSES/MIT.txt). See the [scope notice](../LICENSE). Only submit design changes after reading the [contribution terms](../CONTRIBUTING.md).
+
 ## Files and regeneration
 
 - Open OpenAxis.FCStd for 84 named, individually selectable coloured solids. The saved objects are static B-reps. The editable parameters live in concept.py.

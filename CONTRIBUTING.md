@@ -2,6 +2,13 @@
 
 Start with a reproducible question. Can you independently recover the shoulder moment? Does your motor provide more output torque at 60:1 or 90:1 when both run at 0.5 rad/s?
 
+## Rights before submission
+
+- Submit calculation code, tests and software documentation under [MIT](LICENSES/MIT.txt). This permits commercial use by everyone. Retain all applicable notices.
+- For changes to the restricted design, read [personal use terms](LICENSES/Personal-Use.md) and explicitly accept the [design contribution agreement](LICENSES/Contributions.md) for your final changes before merge. Authors keep their rights. Commercial use by the project maintainer requires the additional grant described there.
+- Separate software and design changes into different pull requests. For feedback alone, use Discussions or an issue. Do not post confidential files, production designs or third-party material without permission.
+- To request commercial or redistribution permission, open a discussion describing the intended use without confidential information. An enquiry or silence does not grant permission.
+
 ## Share a motor curve
 
 1. Copy example_synthetic.csv to a new file. Replace every row with your own measured or redistributable data. Include speed_rad_s and torque_Nm in that order. Convert rpm by multiplying by 2π/60. Keep one positive rotation direction and sort by strictly increasing speed. Use a decimal point.

@@ -41,4 +41,6 @@ All figures are targets. The full parts cost, usable reach, accuracy and payload
 
 [Contributing](CONTRIBUTING.md) · [Community guidelines](CODE_OF_CONDUCT.md) · [Security](SECURITY.md)
 
-Software and accompanying software documentation use the [MIT License](LICENSE). Hardware licensing is still open.
+## Licensing
+
+The [software tools](LICENSES/MIT.txt) are MIT-licensed, including commercial use. The [example design](LICENSES/Personal-Use.md) is available for private, non-commercial study, modification and personal builds. Separate permission is required for redistribution or commercial use of covered design materials, subject to existing rights. Branding is reserved. See the [file-by-file scope](LICENSE).
