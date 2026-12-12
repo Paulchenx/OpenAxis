@@ -1,6 +1,8 @@
 # Changes
 
-## Unreleased
+## v0.2.0-alpha.2 · Distribution and permissions
+
+- Split the downloadable calculation tools and CAD example into separate ZIP files with notices. Added a checked file map.
 
 - Clarified MIT software, personal-use example designs, reserved branding and contribution terms. Prior grants and release archives are unchanged.
 

@@ -1,0 +1,5 @@
+OpenAxis website
+Site code: MIT. See https://github.com/Paulchenx/OpenAxis/blob/main/LICENSES/MIT.txt
+Logo and social preview: reserved project identity.
+Turntable images: personal use terms, subject to earlier rights.
+Full scope: https://github.com/Paulchenx/OpenAxis/blob/main/LICENSE

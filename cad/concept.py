@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """OpenAxis silhouette study. Run with FreeCAD's Python in a new directory."""
 from pathlib import Path
 from math import sin, cos, radians, pi

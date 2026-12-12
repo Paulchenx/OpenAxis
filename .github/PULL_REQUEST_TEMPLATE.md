@@ -7,6 +7,7 @@ Related issue and affected assumptions
 - [ ] Personal-use design. I will provide the explicit statement in [the contribution agreement](https://github.com/Paulchenx/OpenAxis/blob/main/LICENSES/Contributions.md) with the final commit hash before merge.
 
 ## Evidence
+- [ ] Updated LICENSES/files.csv for added, removed or renamed files and checked the distribution scope
 - [ ] Included a reproducible command or inspection procedure
 - [ ] Marked measured and synthetic data separately
 - [ ] Checked data rights and removed private information

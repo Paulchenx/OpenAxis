@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Reproduce the horizontal single-axis screening study in Feasibility.md."""
 import argparse
 import csv

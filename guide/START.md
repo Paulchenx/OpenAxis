@@ -84,4 +84,6 @@ Contributions are welcome. A useful next step is an independent gravity calculat
 
 ## License
 
+[MIT tools](https://github.com/Paulchenx/OpenAxis/releases/download/v0.2.0-alpha.2/OpenAxis-Tools-0.2.0-alpha.2.zip) · [Personal-use CAD package](https://github.com/Paulchenx/OpenAxis/releases/download/v0.2.0-alpha.2/OpenAxis-CAD-0.2.0-alpha.2.zip)
+
 The calculation tools use [MIT](../LICENSES/MIT.txt). The example geometry has [separate personal use terms](../LICENSES/Personal-Use.md). See the [licence map](../LICENSE).

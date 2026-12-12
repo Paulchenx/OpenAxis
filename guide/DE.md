@@ -1,12 +1,12 @@
 # OpenAxis · Einstieg
 
-[Website und Rechner](https://paulchenx.github.io/OpenAxis/) · [English](START.md) · [Downloads](https://github.com/Paulchenx/OpenAxis/releases)
+[Website und Rechner](https://paulchenx.github.io/OpenAxis/) · [English](START.md) · [MIT-Werkzeuge](https://github.com/Paulchenx/OpenAxis/releases/download/v0.2.0-alpha.2/OpenAxis-Tools-0.2.0-alpha.2.zip) · [CAD für Privatnutzung](https://github.com/Paulchenx/OpenAxis/releases/download/v0.2.0-alpha.2/OpenAxis-CAD-0.2.0-alpha.2.zip)
 
 OpenAxis untersucht einen sechsachsigen Roboterarm mit 600 mm angestrebter Reichweite und maximal 500 € Hardwarebudget. Die [Formstudie](../cad/README.md) ist ein veränderliches Beispielmodell. Es gibt noch keinen geprüften Prototyp und keine freigegebene Nutzlast.
 
 ## In fünf Minuten ausprobieren
 
-Die ZIP-Datei aus dem Release entpacken und im Projektordner ein Terminal öffnen. Für die Berechnungen reicht Python 3.11 oder neuer ohne Zusatzpakete. Unter Windows funktioniert statt python auch py -3.13, falls diese Version installiert ist.
+Die ZIP-Datei mit den MIT-Werkzeugen entpacken und im Projektordner ein Terminal öffnen. Für die Berechnungen reicht Python 3.11 oder neuer ohne Zusatzpakete. Unter Windows funktioniert statt python auch py -3.13, falls diese Version installiert ist.
 
 ```sh
 python -m unittest -v

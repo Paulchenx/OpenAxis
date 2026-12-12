@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Render the solids from concept.py using VTK."""
 from concept import build
 import vtk

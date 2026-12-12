@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Compare reductions for J2 at one motor operating point. CSV to stdout."""
 import argparse
 import csv

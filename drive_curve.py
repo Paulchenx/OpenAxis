@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Screen J2 ratios at the SAME joint speed using a supplied motor curve."""
 import argparse
 import csv

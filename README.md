@@ -35,12 +35,14 @@ All figures are targets. The full parts cost, usable reach, accuracy and payload
 
 ## Explore or follow along
 
-- [Download the design preview](https://github.com/Paulchenx/OpenAxis/releases) or [try the Python tools](guide/START.md).
+- [Download the CAD example for personal use](https://github.com/Paulchenx/OpenAxis/releases/download/v0.2.0-alpha.2/OpenAxis-CAD-0.2.0-alpha.2.zip) or [try the Python tools](guide/START.md).
 - [Read the changelog](CHANGELOG.md) for published milestones. Updates may be occasional during development.
 - [Ask a question](https://github.com/Paulchenx/OpenAxis/discussions) or [help check a calculation](https://github.com/Paulchenx/OpenAxis/issues). Contributions in English and German are welcome.
 
 [Contributing](CONTRIBUTING.md) · [Community guidelines](CODE_OF_CONDUCT.md) · [Security](SECURITY.md)
 
 ## Licensing
+
+[MIT tools ZIP](https://github.com/Paulchenx/OpenAxis/releases/download/v0.2.0-alpha.2/OpenAxis-Tools-0.2.0-alpha.2.zip) · [CAD terms](LICENSES/Personal-Use.md) · [File map](LICENSES/files.csv) · [Full release](https://github.com/Paulchenx/OpenAxis/releases/tag/v0.2.0-alpha.2)
 
 The [software tools](LICENSES/MIT.txt) are MIT-licensed, including commercial use. The [example design](LICENSES/Personal-Use.md) is available for private, non-commercial study, modification and personal builds. Separate permission is required for redistribution or commercial use of covered design materials, subject to existing rights. Branding is reserved. See the [file-by-file scope](LICENSE).

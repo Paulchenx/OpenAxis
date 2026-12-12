@@ -19,6 +19,8 @@ The pose uses **absolute** elevations 43°, 141° and 214° from +X towards +Z. 
 
 ## Design permissions
 
+[Download both models with their notices](https://github.com/Paulchenx/OpenAxis/releases/download/v0.2.0-alpha.2/OpenAxis-CAD-0.2.0-alpha.2.zip) · [Bedingungen auf Deutsch](../LICENSES/DE.md)
+
 The example FCStd, STEP and concept image are covered by the [personal use terms](../LICENSES/Personal-Use.md), subject to earlier rights. The Python scripts remain [MIT-licensed](../LICENSES/MIT.txt). See the [scope notice](../LICENSE). Only submit design changes after reading the [contribution terms](../CONTRIBUTING.md).
 
 ## Files and regeneration

@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: MIT | Assets retain separate terms. See NOTICE.txt. */
 const arm=document.querySelector('#arm'), spin=document.querySelector('#spin');
 let frame=0, timer, start;
 function rotate(n){

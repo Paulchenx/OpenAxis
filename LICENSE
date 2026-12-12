@@ -5,7 +5,7 @@ This repository combines open software and a publicly viewable design.
 There is no single licence for every file. Paths are relative to the root.
 
 1. MIT (see LICENSES/MIT.txt)
-   - All Python scripts and tests in this revision, including cad/concept.py
+   - Public Python scripts and tests listed under MIT in LICENSES/files.csv, including cad/concept.py
      and cad/preview.py, and the accompanying software documentation.
    - LoadCases.csv, example_synthetic.csv, Feasibility.md, guide/*.md,
      docs/app.js, docs/index.html, docs/style.css and .github/workflows/*.
@@ -37,5 +37,9 @@ This notice does not revoke previous grants, limit rights under GitHub's
 terms or restrict uses allowed by law. Existing MIT rights remain in force.
 An output does not become restricted merely because an MIT tool produced
 it. This notice does not claim control over independent implementations.
+
+For the complete path inventory see LICENSES/files.csv. For the package
+guide see LICENSES/README.md. Embedded third-party content remains subject
+to its own terms.
 
 See CONTRIBUTING.md for contributions and LICENSES/DE.md for a German guide.

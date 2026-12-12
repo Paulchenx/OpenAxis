@@ -9,6 +9,10 @@ Start with a reproducible question. Can you independently recover the shoulder m
 - Separate software and design changes into different pull requests. For feedback alone, use Discussions or an issue. Do not post confidential files, production designs or third-party material without permission.
 - To request commercial or redistribution permission, open a discussion describing the intended use without confidential information. An enquiry or silence does not grant permission.
 
+## File classification
+
+Update [the file map](LICENSES/files.csv) when adding, deleting or renaming files. Check it with `python tools/distribution.py`. Never submit production CAD, private firmware or commercial records to this public tree.
+
 ## Share a motor curve
 
 1. Copy example_synthetic.csv to a new file. Replace every row with your own measured or redistributable data. Include speed_rad_s and torque_Nm in that order. Convert rpm by multiplying by 2π/60. Keep one positive rotation direction and sort by strictly increasing speed. Use a decimal point.

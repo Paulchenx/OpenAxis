@@ -35,12 +35,14 @@ Alle Zahlen sind Zielwerte. Die tatsächlichen Gesamtkosten, die nutzbare Reichw
 
 ## Anschauen und mitverfolgen
 
-- [Entwurf herunterladen](https://github.com/Paulchenx/OpenAxis/releases) oder [die Python-Werkzeuge ausprobieren](guide/DE.md).
+- [CAD-Beispiel für private Nutzung herunterladen](https://github.com/Paulchenx/OpenAxis/releases/download/v0.2.0-alpha.2/OpenAxis-CAD-0.2.0-alpha.2.zip) oder [die Python-Werkzeuge ausprobieren](guide/DE.md).
 - Im [Änderungsprotokoll](CHANGELOG.md) halten wir veröffentlichte Meilensteine fest. Zwischen den Updates kann einige Zeit liegen.
 - [Fragen stellen](https://github.com/Paulchenx/OpenAxis/discussions) oder [bei einer Berechnung mithelfen](https://github.com/Paulchenx/OpenAxis/issues). Beiträge auf Deutsch und Englisch sind willkommen.
 
 [Mitmachen](CONTRIBUTING.md) · [Umgang miteinander](CODE_OF_CONDUCT.md) · [Sicherheit](SECURITY.md)
 
 ## Nutzungsrechte
+
+[MIT-Werkzeuge als ZIP](https://github.com/Paulchenx/OpenAxis/releases/download/v0.2.0-alpha.2/OpenAxis-Tools-0.2.0-alpha.2.zip) · [Bedingungen für CAD](LICENSES/DE.md) · [Dateizuordnung](LICENSES/files.csv) · [Aktuelle Vorabversion](https://github.com/Paulchenx/OpenAxis/releases/tag/v0.2.0-alpha.2)
 
 Die [Softwarewerkzeuge](LICENSES/MIT.txt) dürfen unter MIT auch kommerziell genutzt werden. Das Beispielmodell darfst du privat und nichtkommerziell untersuchen, verändern und für dich nachbauen. Für Weitergabe oder kommerzielle Nutzung der erfassten Entwürfe brauchst du grundsätzlich eine gesonderte Erlaubnis. Bestehende Rechte bleiben erhalten. Logo und Markenauftritt sind vorbehalten. [Details auf Deutsch](LICENSES/DE.md) · [Geltungsbereich](LICENSE)

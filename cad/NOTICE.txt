@@ -1,0 +1,9 @@
+OpenAxis | Example CAD
+Copyright (c) 2026 Paulchenx
+
+The supplied FCStd, STEP and PNG example files have personal use terms.
+See ../LICENSES/Personal-Use.md and ../LICENSES/DE.md. Earlier grants
+remain valid. The Python scripts are separately licensed under MIT.
+No approval for operating machinery or lifting loads is implied.
+
+https://github.com/Paulchenx/OpenAxis/blob/main/LICENSE
