@@ -1,87 +1,45 @@
-# OpenAxis | Robot arm loads and gear ratios
+[![OpenAxis · Six-axis robot arm concept](assets/banner.png)](https://paulchenx.github.io/OpenAxis/)
 
-How much of a small robot arm's shoulder torque goes into lifting the arm itself? In this example, 6.65 N·m out of 9.59 N·m at a 0.5 kg payload. Moving motors closer to the base may matter as much as choosing a larger reducer.
+[![Calculation tests](https://github.com/Paulchenx/OpenAxis/actions/workflows/tests.yml/badge.svg)](https://github.com/Paulchenx/OpenAxis/actions/workflows/tests.yml)
+[![Software MIT](https://img.shields.io/badge/software-MIT-1265ce)](LICENSE)
+[![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-1265ce)](guide/START.md)
+[![FreeCAD](https://img.shields.io/badge/FreeCAD-concept-1265ce)](cad/README.md)
 
-This early study supports a proposed six-axis educational arm with a 600 mm reach and a €500 hardware ceiling. Reach, cost and payload are design goals. No prototype or rated load exists.
+**[Explore the arm and calculator](https://paulchenx.github.io/OpenAxis/)** · [Quick start](guide/START.md) · [Deutsch](guide/DE.md) · [Downloads](https://github.com/Paulchenx/OpenAxis/releases) · [Roadmap](ROADMAP.md) · [Discussions](https://github.com/Paulchenx/OpenAxis/discussions)
 
-## What changes when the arm has to move at a fixed speed?
+# OpenAxis
 
-At a higher reduction ratio the motor must turn faster to keep the same joint speed. Its available torque can drop enough to cancel the extra leverage. Compare your own motor data with a single command.
+How much of a robot arm’s torque goes into lifting itself? In our horizontal example the shoulder needs **6.65 N·m before adding a payload**. OpenAxis lets you trace that number back to individual masses and compare gear ratios with your own motor data.
 
-```sh
-python drive_curve.py example_synthetic.csv --output-speed 0.5 --payload 0.5
-```
+<p align="center"><a href="https://paulchenx.github.io/OpenAxis/"><img src="assets/rotation.gif" width="360" alt="Turntable view of the static OpenAxis concept"></a></p>
 
-**Illustrative inputs only.** The example CSV is synthetic, with no claimed hardware performance. These results use 70% forward efficiency, zero rotor inertia and no reducer torque cap. The example J2 screening requirement is 15.76 N·m.
+> **Example model only.** The design, dimensions and components may change. The rotating preview shows a fixed pose. [View the still image](cad/concept.png).
 
-| Ratio | Motor rad/s | Available N·m | Margin N·m |
-|---:|---:|---:|---:|
-| 40 | 20 | 16.80 | +1.04 |
-| 60 | 30 | 21.00 | +5.24 |
-| 80 | 40 | 19.04 | +3.28 |
-| 90 | 45 | 17.01 | +1.25 |
-| 100 | 50 | 14.00 | −1.76 |
-| 150 | 75 | outside curve | unknown |
+| Design goal | Current evidence |
+|---|---|
+| Six independently controlled joints | [FreeCAD](cad/OpenAxis.FCStd) and [STEP](cad/OpenAxis.step) exterior study |
+| 600 mm reach | [Reference calculations](Feasibility.md) at a 600 mm payload lever |
+| Hardware up to €500 | [Budget study](Architecture.md) with an unresolved cost gap |
+| Payload | No tested rating or working prototype |
 
-The calculator interpolates linearly between neighbouring points, never extrapolates and reports a blank margin outside the curve. Use --rotor in kg·m² and --limit in N·m for the same operating conditions. Efficiency, rotor inertia and cap apply to every ratio in a single run. Run separate comparisons for different hardware. [Prepare a CSV and reproduce a result](CONTRIBUTING.md).
+## Try a calculation
 
-## Mechanical concept
-
-[![OpenAxis solid model with silver links and blue joint covers](cad/concept.png)](cad/README.md)
-
-**Example model only.** The design, dimensions and components may change as development continues.
-
-[FreeCAD model](cad/OpenAxis.FCStd) · [STEP geometry](cad/OpenAxis.step) · [Parameters and verification](cad/README.md)
-
-This is a static shape study. The load calculations use their own idealised mass and geometry assumptions. The CAD envelopes are not production parts.
-
-
-## Reproduce the study
-
-Use Python 3.11 and its standard library in this folder.
+Download and extract the [alpha](https://github.com/Paulchenx/OpenAxis/releases/tag/v0.2.0-alpha.1). Run these commands from the project root with Python 3.11 or later. No additional packages are needed for the calculations.
 
 ```sh
 python -m unittest -v
-python load_cases.py
-python load_cases.py --payload 0.75
+python load_cases.py --payload 0.5
+python drive_curve.py example_synthetic.csv --ratios 40 60 90 150
 ```
 
-The default command prints six joints at six payloads as CSV. The last example evaluates 0.75 kg of payload in addition to the assumed tool. Expect 11.06568 N·m static shoulder torque. Compare with [reference rows](LoadCases.csv) and inspect the [equations and body assumptions](Feasibility.md). The [architecture study](Architecture.md) includes the preliminary cost breakdown.
+With the synthetic curve, 60:1 provides **21.00 N·m** at 0.5 rad/s. At the same joint speed, 90:1 provides only **17.01 N·m** because the motor turns faster. The calculator leaves 150:1 blank because the requested speed falls outside the supplied data.
 
-## Compare shoulder gear ratios at fixed motor speed
+[Understand the equations](Feasibility.md) · [Compare fixed motor speeds](guide/START.md) · [Rebuild the shape study](cad/README.md) · [See changes](CHANGELOG.md)
 
-```sh
-python gearbox.py --help
-python gearbox.py --payload 5 --ratios 90 150
-python gearbox.py --payload 5 --ratios 90 150 --rotor 0.0001
-python gearbox.py --payload 1 --ratios 40 60 90 --limit 25
-```
+## Help improve the model
 
-The example assumes 0.6 N·m available at a motor speed of 20 rad/s, with 70% total forward efficiency. For a belt and reducer in series, multiply their ratios and separately multiply their efficiencies. A 3:1 belt and 30:1 reducer give 90:1 overall. Supply the actual running torque at the chosen speed. Holding torque cannot establish it.
+Start with [a unit conversion example](https://github.com/Paulchenx/OpenAxis/issues/1), [check the elbow maths](https://github.com/Paulchenx/OpenAxis/issues/2) or [share a motor curve](https://github.com/Paulchenx/OpenAxis/issues/4). Please describe your inputs and how others can reproduce your result.
 
-| Ratio | Output rad/s | Available N·m, rotor omitted | Available N·m, example rotor 0.0001 kg·m² |
-|---:|---:|---:|---:|
-| 40 | 0.500 | 16.80 | 16.58 |
-| 90 | 0.222 | 37.80 | 36.67 |
-| 150 | 0.133 | 63.00 | 59.85 |
+[Contributing](CONTRIBUTING.md) · [Community guidelines](CODE_OF_CONDUCT.md) · [Security](SECURITY.md)
 
-The 5 kg example needs 60.35 N·m at J2 including the illustrative multiplier. **The 150:1 result changes sign** when the example rotor inertia is included. This is a sensitivity study. No 5 kg capacity has been demonstrated.
-
-For reduction i and motor inertia J, the calculation uses
-
-- Output speed = motor speed / i
-- Available output torque = (motor torque − J × i × 2 rad/s²) × i × efficiency
-- Optional output cap = applicable gearbox torque limit at this duty
-- Margin = capped available torque − 1.5 × single-axis J2 demand
-
-A blank limit means the reducer rating is unchecked. Negative available torque means the assumed acceleration cannot be sustained even before the external load. The motor operating point and the from-rest load screen are combined for comparison only. Acceleration and speed are not a simulated trajectory.
-
-## Scope and contributions
-
-One horizontal pose, one accelerating joint at a time. The model omits transmission inertia, elasticity, simultaneous motion, heat and braking. Positive margin cannot qualify an arm for lifting. Do not use the scripts to control hardware.
-
-Contributions are welcome. A useful next step is an independent gravity calculation or a measured motor curve with voltage, driver settings, speed and temperature. Please include units, distinguish measurements from assumptions and run the test suite before proposing a change.
-
-## License
-
-The software and accompanying software documentation use the [MIT License](LICENSE). Hardware licensing remains undecided. The CAD files show a preliminary example design.
+Software and accompanying software documentation use the [MIT License](LICENSE). Hardware licensing remains undecided. The calculations do not establish safe lifting capacity.

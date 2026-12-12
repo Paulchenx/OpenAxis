@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OpenAxis • Six-axis robot arm concept</title>
+<meta name="description" content="Rotate a six-axis FreeCAD concept, estimate gear ratios and reproduce joint load calculations.">
+<meta property="og:image" content="https://paulchenx.github.io/OpenAxis/social.png">
+<link rel="icon" href="logo.svg"><link rel="stylesheet" href="style.css"></head>
+<body id="top"><header><nav><a class="brand" href="#top"><img src="logo.svg" alt="" width="34">OpenAxis</a>
+<a href="#top" class="active">Overview</a><a href="#calc">Calculator</a><a href="#docs">Docs</a><a href="https://github.com/Paulchenx/OpenAxis">GitHub ↗</a></nav></header>
+<main><section class="hero"><div><h1>OpenAxis</h1><h2>A six-axis robot arm, in the open.</h2>
+<p>Explore a modular arm designed around a €500 hardware budget. Inspect the FreeCAD model, compare motor curves and check the maths behind each joint.</p>
+<div class="buttons"><a class="primary" href="https://github.com/Paulchenx/OpenAxis/releases/tag/v0.2.0-alpha.1"><span>↓</span> Downloads</a>
+<a href="https://github.com/Paulchenx/OpenAxis/tree/main/cad"><span>◇</span> Explore design</a></div></div>
+<figure><img id="arm" src="frames/00.webp" alt="Silver articulated robot arm with blue joint covers" draggable="false" tabindex="0" role="slider" aria-label="Viewing angle in degrees" aria-valuemin="0" aria-valuemax="355" aria-valuenow="0">
+<figcaption><button id="spin" aria-pressed="false">▶ Rotate</button> Drag or use ← →</figcaption></figure></section>
+<div class="spec"><div><b>6</b> axes</div><div><b>600</b> mm target</div><div><b>€500</b> budget</div><div><b>Concept</b> stage</div></div>
+<div class="lower"><section id="calc"><h2>Gear ratio calculator</h2><p>Estimate the reduction at one motor operating point.</p>
+<div class="grid"><form><label>Target torque (N·m)<input id="target" type="number" step="any" min="0" value="15.76" required></label>
+<label>Motor torque (N·m)<input id="motor" type="number" step="any" min="0" value="0.6" required></label>
+<label>Efficiency (%)<input id="eff" type="number" step="any" min="0" max="100" value="70" required></label></form>
+<div class="result">Required ratio<output aria-live="polite"></output><small id="math"></small></div></div>
+<p class="note">Use running torque at your motor speed. This estimate omits inertia, temperature and gearbox limits. It cannot establish a safe payload.</p></section>
+<section id="docs"><h2>Resources</h2>
+<a href="https://github.com/Paulchenx/OpenAxis/blob/main/guide/START.md">Getting started</a>
+<a href="https://github.com/Paulchenx/OpenAxis/blob/main/guide/DE.md" lang="de">Deutsche Anleitung</a>
+<a href="https://github.com/Paulchenx/OpenAxis/raw/refs/heads/main/cad/OpenAxis.FCStd">FreeCAD model ↓</a>
+<a href="https://github.com/Paulchenx/OpenAxis/raw/refs/heads/main/cad/OpenAxis.step">STEP geometry ↓</a>
+<a href="https://github.com/Paulchenx/OpenAxis/blob/main/ROADMAP.md">Roadmap</a>
+<a href="https://github.com/Paulchenx/OpenAxis/issues">Contribute ↗</a></section></div>
+<footer>Example model only. The design, dimensions and components may change. No prototype or rated payload has been validated.</footer></main>
+<script src="app.js"></script></body></html>
