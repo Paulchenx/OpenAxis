@@ -4,6 +4,38 @@ How much of a small robot arm's shoulder torque goes into lifting the arm itself
 
 This early study supports a proposed six-axis educational arm with a 600 mm reach and a €500 hardware ceiling. Reach, cost and payload are design goals. No prototype or rated load exists.
 
+## What changes when the arm has to move at a fixed speed?
+
+At a higher reduction ratio the motor must turn faster to keep the same joint speed. Its available torque can drop enough to cancel the extra leverage. Compare your own motor data with a single command.
+
+```sh
+python drive_curve.py example_synthetic.csv --output-speed 0.5 --payload 0.5
+```
+
+**Illustrative inputs only.** The example CSV is synthetic, with no claimed hardware performance. These results use 70% forward efficiency, zero rotor inertia and no reducer torque cap. The example J2 screening requirement is 15.76 N·m.
+
+| Ratio | Motor rad/s | Available N·m | Margin N·m |
+|---:|---:|---:|---:|
+| 40 | 20 | 16.80 | +1.04 |
+| 60 | 30 | 21.00 | +5.24 |
+| 80 | 40 | 19.04 | +3.28 |
+| 90 | 45 | 17.01 | +1.25 |
+| 100 | 50 | 14.00 | −1.76 |
+| 150 | 75 | outside curve | unknown |
+
+The calculator interpolates linearly between neighbouring points, never extrapolates and reports a blank margin outside the curve. Use --rotor in kg·m² and --limit in N·m for the same operating conditions. Efficiency, rotor inertia and cap apply to every ratio in a single run. Run separate comparisons for different hardware. [Prepare a CSV and reproduce a result](CONTRIBUTING.md).
+
+## Mechanical concept
+
+[![OpenAxis solid model with silver links and blue joint covers](cad/concept.png)](cad/README.md)
+
+**Example model only.** The design, dimensions and components may change as development continues.
+
+[FreeCAD model](cad/OpenAxis.FCStd) · [STEP geometry](cad/OpenAxis.step) · [Parameters and verification](cad/README.md)
+
+This is a static shape study. The load calculations use their own idealised mass and geometry assumptions. The CAD envelopes are not production parts.
+
+
 ## Reproduce the study
 
 Use Python 3.11 and its standard library in this folder.
@@ -16,7 +48,7 @@ python load_cases.py --payload 0.75
 
 The default command prints six joints at six payloads as CSV. The last example evaluates 0.75 kg of payload in addition to the assumed tool. Expect 11.06568 N·m static shoulder torque. Compare with [reference rows](LoadCases.csv) and inspect the [equations and body assumptions](Feasibility.md). The [architecture study](Architecture.md) includes the preliminary cost breakdown.
 
-## Compare shoulder gear ratios
+## Compare shoulder gear ratios at fixed motor speed
 
 ```sh
 python gearbox.py --help
@@ -52,4 +84,4 @@ Contributions are welcome. A useful next step is an independent gravity calculat
 
 ## License
 
-The software and accompanying software documentation use the [MIT License](LICENSE). No hardware design files are included.
+The software and accompanying software documentation use the [MIT License](LICENSE). Hardware licensing remains undecided. The CAD files show a preliminary example design.
